@@ -1,6 +1,3 @@
 I am Master
-<<<<<<< HEAD
 I am Payment
-=======
 I am Login
->>>>>>> login
